@@ -90,7 +90,7 @@ Developed as a final-year academic project. Further improvements and additional 
 
 ## Author
 
-**Developed by:** [Your Name]  
+**Developed by:** michael ugwu owoicho 
 **Institution:** Nasarawa State University, Keffi  
 **Department:** Computer Science
 
