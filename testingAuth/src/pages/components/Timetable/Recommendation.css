@@ -1,0 +1,43 @@
+.recommendation {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: #e8f3e4;
+  border-radius: 10px;
+}
+
+.recommendation p {
+  margin: 0;
+}
+
+.recommendation-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  background: #0b5a2b;
+  border-radius: 50%;
+}
+
+.recommendation-title {
+  font-size: 11px;
+  font-weight: 700;
+  color: #14341f;
+}
+
+.recommendation-text {
+  font-size: 11px;
+  font-weight: 500;
+  color: #2f4a38;
+}
+
+/* Keep the text clear of the floating meetup card on wide screens */
+@media (min-width: 761px) {
+  .recommendation {
+    max-width: 55%;
+  }
+}

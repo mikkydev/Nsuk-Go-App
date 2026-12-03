@@ -1,0 +1,30 @@
+.errorPage{
+    margin: auto;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    padding: 20px;
+    border-bottom-left-radius: 1.5em;
+    /* justify-content: center;  */
+    min-height: 100vh; 
+    min-height: 90dvh;
+    text-align: center;
+}
+.errorPage p{
+    font-family: sans-serif;
+    opacity: 0.5;
+}
+.errorButton{
+    padding: 15px;
+    background-color: lightgreen;
+    border-radius: 10px;
+    border: none;
+    margin-top: 10px;
+    font-weight: 600;
+}
+.errorPage h3{
+    font-family: sans-serif;
+}

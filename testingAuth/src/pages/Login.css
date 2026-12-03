@@ -1,0 +1,392 @@
+/* Load the font (your old CSS used it but never loaded it) */
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+
+/* body {
+    /* background for the whole page *
+    background:
+        radial-gradient(circle at 15% 20%, rgba(220, 248, 200, 0.45) 0%, transparent 45%),
+        radial-gradient(circle at 85% 75%, rgba(180, 235, 175, 0.35) 0%, transparent 50%),
+        #f3fdea;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    padding: 0;
+} 
+*/
+body {
+    background-color: #f8fafc;
+    color: #0f172a;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+/* ---------- The card ---------- */
+.LoginAuth {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    box-sizing: border-box;
+    width: min(calc(100% - 32px), 420px); /* fluid: never wider than 420px */
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid rgba(39, 111, 39, 0.12);
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 2px rgb(220, 218, 218);
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.LoginAuth *,
+.LoginAuth *::before,
+.LoginAuth *::after {
+    box-sizing: border-box;
+}
+
+.LoginAuth label {
+    display: block;
+    width: 100%;
+}
+
+/* ---------- Titles ---------- */
+.login {
+    margin: 0;
+    padding: 5px 0;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 600;
+    font-size: 23px;
+}
+
+.login-para {
+    margin: 0;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    opacity: 0.5;
+}
+
+#emailpara {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    padding-top: 30px;
+    padding-bottom: 6px;
+}
+
+/* ---------- Password row heading ---------- */
+#passInput {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    padding-bottom: 9px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 500;
+    font-size: 12px;
+}
+
+#passInput #passwordPara {
+    margin: 0;
+    font-weight: 600;
+}
+
+.forgotPasskey {
+    text-decoration: none;
+    color: black;
+}
+
+.forgotPasskey:hover {
+    color: green;
+}
+
+.gray {
+    color: rgb(150, 149, 149);
+}
+
+/* ---------- Email input ---------- */
+.input-container {
+    position: relative;
+    width: 100%;
+}
+
+.input-container .input-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 17px;
+    color: #777;
+    pointer-events: none;
+}
+
+#email,
+.input-container input {
+    display: block;
+    width: 100%;               /* fills the card, no more fixed 22em */
+    height: 46px;
+    padding: 12px 12px 12px 42px !important;
+    border: none;
+    border-radius: 6px;
+    background-color: rgba(39, 111, 39, 0.08);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.input-container input::placeholder {
+    font-size: 12px;
+    color: #888;
+    text-overflow: ellipsis;
+}
+
+/* ---------- Password input ---------- */
+.password-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 46px;
+    padding: 0 12px;
+    background-color: rgba(39, 111, 39, 0.08);
+    border-radius: 6px;
+}
+
+#password,
+.password-container input {
+    flex: 1;
+    min-width: 0;              /* lets the input shrink on tiny screens */
+    width: auto;
+    height: 100%;
+    padding: 0 10px !important;
+    border: none;
+    background: transparent;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.password-container input::placeholder {
+    font-size: 12px;
+}
+
+.password-container .input-icon {
+    position: static;          /* sits inside the flex row */
+    transform: none;
+    font-size: 17px !important;
+    color: #555;
+}
+
+.password-container .password-eye {
+    font-size: 20px;
+    cursor: pointer;
+    color: #000;
+}
+
+/* focus ring so you can see which box is active */
+#email:focus,
+.password-container:focus-within {
+    box-shadow: 0 0 0 2px rgba(12, 87, 23, 0.35);
+}
+
+/* ---------- Button ---------- */
+.home_login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    width: 100%;               /* was fixed 290px */
+    margin-top: 25px;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #0c5717;
+    color: white;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.home_login:hover {
+    background-color: #084211;
+}
+
+.btnIconInLogin {
+    font-size: 14px !important;
+}
+
+.errorMessage {
+    margin: 8px 0 0;
+    min-height: 1em;
+    font-size: 12px;
+    color: #b91c1c;
+}
+
+/* ---------- Bottom part ---------- */
+#hrline {
+    width: 100%;               /* was fixed 15em */
+    opacity: 0.5;
+}
+
+.donthave {
+    display: block;
+    text-align: center;
+    padding-top: 13px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 600;
+}
+
+/* ==========================================================
+   MOBILE: everything bigger and easier to tap
+   ========================================================== */
+@media (max-width: 600px) {
+    .LoginAuth {
+        width: calc(100% - 24px);
+        margin: 24px auto;
+        padding: 26px 20px;
+    }
+
+    .login {
+        font-size: 28px;
+    }
+
+    .login-para {
+        font-size: 15px;
+    }
+
+    #emailpara {
+        font-size: 15px;
+        padding-top: 24px;
+    }
+
+    #passInput {
+        font-size: 14px;
+    }
+
+    #email,
+    .input-container input,
+    .password-container {
+        height: 54px;
+    }
+
+    /* 16px stops iPhones from zooming in when you tap a field */
+    #email,
+    .input-container input,
+    #password,
+    .password-container input {
+        font-size: 16px;
+    }
+
+    .input-container input::placeholder,
+    .password-container input::placeholder {
+        font-size: 14px;
+    }
+
+    .input-container .input-icon,
+    .password-container .input-icon {
+        font-size: 22px !important;
+    }
+
+    .password-container .password-eye {
+        font-size: 24px;
+    }
+
+    .home_login {
+        padding: 16px;
+        font-size: 16px;
+    }
+
+    .btnIconInLogin {
+        font-size: 18px !important;
+    }
+
+    .donthave {
+        font-size: 15px;
+        padding-top: 16px;
+    }
+
+    .errorMessage {
+        font-size: 14px;
+    }
+}
+
+/* Tablets */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .LoginAuth {
+        width: 460px;
+        margin-top: 8vh;
+    }
+}
+
+/* Phones turned sideways */
+@media (max-height: 500px) and (orientation: landscape) {
+    .LoginAuth {
+        margin: 12px auto;
+        padding: 16px 24px;
+    }
+
+    #emailpara {
+        padding-top: 12px;
+    }
+
+    #email,
+    .input-container input,
+    .password-container,
+    .home_login {
+        height: 44px;
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    .home_login {
+        margin-top: 14px;
+    }
+}
+/* ---------- Added: validation, eye button, disabled, messages ---------- */
+
+/* red ring when the Email/Matric box is invalid */
+#email.input-invalid,
+#email.input-invalid:focus {
+    box-shadow: 0 0 0 2px rgba(185, 28, 28, 0.5);
+    background-color: rgba(185, 28, 28, 0.05);
+}
+
+/* the eye is now a real button, but keeps the old icon look */
+.password-eye-btn {
+    display: flex;
+    align-items: center;
+    padding: 0;
+    border: none;
+    border-radius: 4px;
+    background: none;
+    cursor: pointer;
+}
+
+/* keyboard focus outlines */
+.password-eye-btn:focus-visible,
+.forgotPasskey:focus-visible,
+.home_login:focus-visible {
+    outline: 2px solid #0c5717;
+    outline-offset: 2px;
+}
+
+/* while signing in */
+.home_login:disabled,
+.home_login:disabled:hover {
+    background-color: #0c5717;
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+#email:disabled,
+#password:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* success message (password reset sent) */
+.errorMessage.successMessage {
+    color: #0c5717;
+}

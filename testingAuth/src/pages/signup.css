@@ -1,0 +1,191 @@
+/* ---------- The card ---------- */
+.signup-box {
+    box-sizing: border-box;
+    width: min(30em, calc(100% - 32px));
+    margin: 30px auto;
+    padding: 32px;
+    border-radius: 25px;
+    box-shadow: 1px 1px 1px 2px rgb(220, 218, 218);
+    background-color: #ffff;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.signup-box *,
+.signup-box *::before,
+.signup-box *::after {
+    box-sizing: border-box;
+}
+
+#signupheading {
+    margin: 0 0 12px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.disclaimer {
+    margin: 0 0 8px;
+    padding: 8px;
+    background-color: rgb(213, 237, 245);
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 15px;
+    border-radius: 12px;
+}
+
+/* ---------- Fields ---------- */
+.signup-field {
+    margin-top: 14px;
+}
+
+.signup-fieldset {
+    min-width: 0;
+    margin: 14px 0 0;
+    padding: 0;
+    border: 0;
+}
+
+.signup-label {
+    display: block;
+    margin-bottom: 6px;
+    padding: 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.signup-input {
+    display: block;
+    width: 100%;
+    height: 42px;
+    padding: 0 12px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    background-color: rgb(237, 235, 235);
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.signup-input::placeholder {
+    font-size: 12px;
+    color: #888;
+}
+
+.signup-input:focus {
+    outline: 2px solid rgba(12, 87, 23, 0.5);
+    outline-offset: 1px;
+}
+
+.signup-input:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.signup-input--invalid {
+    border-color: #b91c1c;
+    background-color: rgba(185, 28, 28, 0.05);
+}
+
+.signup-error {
+    margin: 4px 0 0;
+    font-size: 12px;
+    color: #b91c1c;
+}
+
+/* ---------- Radios and checkbox ---------- */
+.signup-choices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+}
+
+.signup-choice {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+}
+
+.signup-choice input {
+    accent-color: #0c5717;
+}
+
+/* ---------- Button and messages ---------- */
+#btnToCreateAccount {
+    display: block;
+    width: 100%;
+    margin-top: 22px;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    background-color: #0c5717;
+    color: #fff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#btnToCreateAccount:hover {
+    background-color: #084211;
+}
+
+#btnToCreateAccount:disabled,
+#btnToCreateAccount:disabled:hover {
+    background-color: #0c5717;
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+#btnToCreateAccount:focus-visible,
+.forExistingUserlink:focus-visible {
+    outline: 2px solid #0c5717;
+    outline-offset: 2px;
+}
+
+.signup-message {
+    margin: 8px 0 0;
+    min-height: 1em;
+    font-size: 13px;
+}
+
+.signup-message--error {
+    color: #b91c1c;
+}
+
+.signup-message--success {
+    color: #0c5717;
+    font-weight: 600;
+}
+
+.forExistingUserlink {
+    display: block;
+    margin-top: 16px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+    color: #0c5717;
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 600px) {
+    .signup-box {
+        padding: 24px 18px;
+    }
+
+    /* 16px stops iPhones from zooming in when you tap a field */
+    .signup-input {
+        height: 48px;
+        font-size: 16px;
+    }
+
+    .signup-input::placeholder {
+        font-size: 14px;
+    }
+
+    .signup-choice {
+        font-size: 15px;
+    }
+}

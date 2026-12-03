@@ -1,0 +1,39 @@
+/* Academic Nexus design tokens (from the Stitch design.md).
+   Every dashboard uses these variables so all roles look like one product. */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap");
+
+:root {
+  --nx-primary: #055610;
+  --nx-forest: #276f27;
+  --nx-forest-dark: #1f5a1f;
+  --nx-emerald: #499a13;
+  --nx-lime: #8eca3c;
+  --nx-chartreuse: #bbdc12;
+
+  --nx-bg: #f1fbf4;
+  --nx-mint: #a3fdc6;
+  --nx-surface: #ffffff;
+  --nx-surface-low: #edf7e5;
+  --nx-surface-high: #e1ebda;
+  --nx-text: #151e13;
+  --nx-text-soft: #40493d;
+  --nx-border: #c0c9ba;
+  --nx-border-soft: #e2eadf;
+
+  --nx-critical: #d9381e;
+  --nx-critical-bg: #fdf2f0;
+  --nx-warning: #b45309;
+  --nx-warning-bg: #fef9e7;
+  --nx-clear-bg: #eaf4e7;
+
+  --nx-radius: 0.5rem;
+  --nx-radius-md: 0.75rem;
+  --nx-radius-lg: 1rem;
+  --nx-radius-pill: 9999px;
+
+  --nx-shadow-1: 0 1px 2px rgba(11, 19, 9, 0.03);
+  --nx-shadow-2: 0 4px 12px -2px rgba(39, 111, 39, 0.08), 0 2px 6px -1px rgba(11, 19, 9, 0.04);
+
+  --nx-font-heading: "Plus Jakarta Sans", sans-serif;
+  --nx-font-body: "Inter", sans-serif;
+}

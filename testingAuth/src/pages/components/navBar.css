@@ -1,0 +1,191 @@
+
+.subContainer{
+    display: flex;
+    padding: 14px;
+    background-color:white;
+    background-color: #ffffff;
+    align-items: center;
+    box-shadow: 0 8px 6px -6px rgb(220, 218, 218);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.navContainer{
+    display: flex;
+    gap: 50px;
+    justify-content: s;
+    text-decoration: none;
+    list-style-type: none;
+    margin-left: 10em;
+    
+}
+.subContainer span{
+    margin-right: 10em;
+    padding-right: 20px;
+    font-family:"Plus jakarta Sans ", sans-serif;
+    font-weight: 500;
+    font-optical-sizing: auto;
+}
+.navContainer nav{
+    display: flex;
+    /* justify-content:; */
+    /* align-items: ; */
+    gap: 5px;
+}
+.navContainer nav p{
+    margin-left: 10em;
+    position:static;
+    border: 1px solid black;
+    background-color: #5be36fcf;
+    padding: 4px;
+    padding-left: 4px;
+    width: 9em;
+    border-radius: 12px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+
+}
+.navlogin_signUp{
+    /* border: 1px solid black; */
+    padding-left: px;
+    padding: 4.7px;
+    margin-left:250px ;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    text-align: center;
+    color: black;
+    border-radius: 4px;
+}
+.navSign_Up{
+    background-color: #075E3B;
+    padding-right: 4px;
+    color: black;
+    text-decoration: none;
+    padding: 2px;
+    padding-right: 12px;
+    padding-left: 12px;
+    color: white;
+    border-bottom-right-radius: 4px;
+    border-top-right-radius: 4px;
+}
+.navSign_Up:hover{
+    color: black;
+    background-color: white;
+}
+.navLogin{
+    color: black;
+    text-decoration: none;
+    padding: 2px;
+}
+.navLogin:hover{
+    background-color:#075E3B;
+    border-bottom-left-radius: 4px;
+    border-top-left-radius: 4px;
+    color: white;
+}
+#logo{
+    color: #075E3B;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 600;
+}
+.links{
+    display: flex;
+    gap: 50px;
+    list-style: none;   
+    padding: 0;
+    margin: 0;
+}
+.list{
+    list-style: none;   
+}
+.anchor{
+    text-decoration: none;  
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: #075E3B;
+}
+.anchor:hover{
+    color: #f8c301;
+    font-size: 13.2px;
+    text-decoration: none;
+}
+#logopics{
+    width: 50px;
+    padding-left: 5px;
+    padding-right: 10px;
+    padding-top: 10px;
+}
+
+
+
+
+/* hamburger, responsiveness */
+.menuBtn{
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+/* tablets / small laptops: shrink the big em gaps */
+@media (max-width: 1100px){
+    .navContainer{
+        margin-left: 3em;
+        gap: 20px;
+    }
+    .subContainer span{
+        margin-right: 3em;
+    }
+    .navContainer nav p{
+        margin-left: 3em;
+    }
+    .links{
+        gap: 25px;
+    }
+}
+
+/* phones: drop down */
+@media (max-width: 768px){
+    .subContainer{
+        flex-wrap: wrap;
+        align-items: center;
+    }
+    .subContainer span{
+        margin-right: 0;
+    }
+    .menuBtn{
+        display: block;
+    }
+    .navContainer{
+        display: none;
+        width: 100%;
+        flex-basis: 100%;
+        margin-left: 0;
+    }
+    .navContainer.open{
+        display: flex;
+    }
+    .navContainer nav{
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+    .links{
+        flex-direction: column;
+        gap: 12px;
+        padding: 0;
+        margin: 12px 0 0;
+    }
+    .navContainer nav p{
+        margin-left: 0;
+    }
+    #anchor,
+    #anchor:hover{
+        font-size: 15px;
+    }
+}

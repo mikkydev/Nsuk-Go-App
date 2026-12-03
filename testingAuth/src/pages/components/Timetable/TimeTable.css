@@ -1,0 +1,134 @@
+.timetable {
+  position: relative;
+  max-width: 760px;
+  margin: 24px auto 60px;
+  padding: 22px 24px 24px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(20, 70, 40, 0.12);
+  font-family: "Plus Jakarta Sans", "Inter", "Segoe UI", system-ui, sans-serif;
+  color: #14341f;
+}
+
+/* ---------- Header ---------- */
+.timetable-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.timetable-title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.timetable-title h2 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.timetable-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #5f8f6a;
+}
+
+.timetable-badge {
+  padding: 2px 8px;
+  font-size: 10px;
+  font-weight: 600;
+  color: #5a6b5f;
+  background: #e6efe6;
+  border-radius: 6px;
+}
+
+/* ---------- Tabs ---------- */
+.timetable-tabs {
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  background: #eef5ec;
+  border-radius: 8px;
+}
+
+.tab {
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  font-family: inherit;
+  color: #5a6b5f;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.tab:hover {
+  color: #0b5a2b;
+}
+
+.tab-active {
+  color: #0b5a2b;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.tab:focus-visible {
+  outline: 2px solid #0b5a2b;
+  outline-offset: 1px;
+}
+
+/* ---------- Grid ---------- */
+.timetable-scroll {
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.timetable-grid {
+  display: grid;
+  grid-template-columns: 56px repeat(4, minmax(130px, 1fr));
+  gap: 8px;
+  min-width: 640px;
+}
+
+.grid-label,
+.grid-time {
+  font-size: 10px;
+  font-weight: 600;
+  color: #6b7d70;
+  padding: 0 4px 4px;
+}
+
+.grid-time {
+  text-align: center;
+}
+
+.grid-day {
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #14341f;
+  background: #e6f1e1;
+  border-radius: 8px;
+}
+
+/* ---------- Phone screens ---------- */
+@media (max-width: 600px) {
+  .timetable {
+    padding: 16px;
+    margin: 12px;
+  }
+}
+
+.timetable-row {
+  display: contents;
+}
